@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<Plugin>
+    <Information>
+        <Name>~PrimeGroupParseMetaDataReloader</Name>
+        <Author>Rolo</Author>
+        <Version>1.0</Version>
+        <Description>Group</Description>
+        <Image>PrimePlugins/RaidTools/Images/ParseLogo.tga</Image>
+    </Information>
+    <Package>PrimePlugins.PrimeGroupParseMetaDataReloader.Main</Package>
+    <Configuration Apartment="~PrimeGroupParseMetaDataReloader" />
+</Plugin>

@@ -1,0 +1,10 @@
+PrimeUIPermissionType = enum()
+PrimeUIPermissionType.Skill = 0
+PrimeUIPermissionType.Location = 1
+PrimeUIPermissionType.InstanceSpace = 2
+PrimeUIPermissionType.InstanceTier = 3
+PrimeUIPermissionType.PvP = 4
+PrimeUIPermissionType.Class = 5
+PrimeUIPermissionType.Role = 6
+PrimeUIPermissionType.Line = 7
+PrimeUIPermissionType.Character = 8

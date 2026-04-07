@@ -1,0 +1,5 @@
+import "PrimePlugins.RaidTools.GroupVitals.GroupVitalHandler"
+import "PrimePlugins.RaidTools.GroupVitals.GroupFrame"
+import "PrimePlugins.RaidTools.GroupVitals.MoveFrame"
+import "PrimePlugins.RaidTools.GroupVitals.PlayerFrame"
+import "PrimePlugins.RaidTools.GroupVitals.GroupVitalsOptions"

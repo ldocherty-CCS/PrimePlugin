@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<Plugin>
+    <Information>
+        <Name>Prime Parse</Name>
+        <Author>Rolo</Author>
+        <Version>4.5</Version>
+        <Description>Prime Parse.
+
+Click on the plugin icon to add more windows.
+
+    </Description>
+        <Image>PrimePlugins/RaidTools/Images/ParseLogo.tga</Image>
+    </Information>
+    <Package>PrimePlugins.Parse.Main</Package>
+    <Configuration Apartment="Prime Parse" />
+</Plugin>

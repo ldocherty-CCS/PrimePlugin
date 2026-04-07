@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginConfig xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Id>1085</Id>
+  <Name>PrimePlugin</Name>
+  <Version>13.9.16</Version>
+  <Author>Rolo</Author>
+  <InfoUrl>http://www.lotrointerface.com/downloads/info1085</InfoUrl>
+  <DownloadUrl>http://www.lotrointerface.com/downloads/download1085</DownloadUrl>
+  <Descriptors>
+    <descriptor>PrimePlugins\PrimeBagReloader.plugin</descriptor>
+    <descriptor>PrimePlugins\PrimeBags.plugin</descriptor>
+    <descriptor>PrimePlugins\PrimeParse.plugin</descriptor>
+    <descriptor>PrimePlugins\PrimePartyVitals.plugin</descriptor>
+    <descriptor>PrimePlugins\PrimePartyVitalsReloader.plugin</descriptor>
+    <descriptor>PrimePlugins\PrimePlugin.plugin</descriptor>
+    <descriptor>PrimePlugins\PrimeReloader.plugin</descriptor>
+    <descriptor>PrimePlugins\PrimeVitals.plugin</descriptor>
+    <descriptor>PrimePlugins\PrimeVitalsReloader.plugin</descriptor>
+  </Descriptors>
+</PluginConfig>

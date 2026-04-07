@@ -1,0 +1,61 @@
+4.5
+Added reset button to history overview
+
+4.4
+Reworked combat handling
+Added group total damage category
+Popup for group damage extended to show target breakdown for players
+
+4.3
+Group data is now accepted up to 10 seconds after session end to allow for group data to come in after the fact (this is cancelled if you start a new session right away)
+
+4.2
+Class resource is now added to output
+
+4.1
+Updated Icon data
+
+4.0
+PrimePlugin fight tracking is now used to give accurate parse tracking for the fight
+Updated output
+
+3.6
+Parse output for v1.0.1
+    Fixed mapped data
+    Updated meta daata
+
+3.5
+Parse output update for 1.0
+    Reduced output size and creation time
+    Added kill breakdown
+    Fixed string errors
+    Fixed effect output
+
+3.4
+More data is now shown in the graph and meters (hover)
+Added output
+
+3.1
+Fixed parse history window if data entries exceed 20 items
+Added separate category for debuff uptime
+
+3.0
+Reworked
+
+1.4
+Added loading for EU clients
+Added share/input buttons and fields
+
+1.3
+Added chatOutput for parses in the overview window
+
+1.2
+Fixed item icons not moving
+Gave highlight to skill icons when hovered over their timestamp in the dps graph
+Fixed chat output
+
+1.1
+Fixed swapping errors
+
+1.0
+Initial version

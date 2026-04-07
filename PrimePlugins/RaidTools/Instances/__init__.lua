@@ -1,0 +1,5 @@
+import "PrimePlugins.RaidTools.Instances.InstanceController"
+import "PrimePlugins.RaidTools.Instances.InstanceData"
+import "PrimePlugins.RaidTools.Instances.FightHandling"
+import "PrimePlugins.RaidTools.Instances.TEQHandling"
+import "PrimePlugins.RaidTools.Instances.InstanceWindow"

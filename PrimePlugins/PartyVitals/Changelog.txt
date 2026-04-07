@@ -1,0 +1,12 @@
+1.1
+Frames will be updated only when neccesary
+Frames will only be updated one at a time
+Effect icons will only be updated when necessary
+Small layout now does not set their icons on the row below Initial
+Decreased size of effect icons
+More effecient use of space on big frames
+Added loading for EU clients
+Slowed down update time to about 2-3x per second for frames and effects
+
+1.0
+Initial version

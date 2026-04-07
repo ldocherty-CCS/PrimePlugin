@@ -1,0 +1,62 @@
+2.4
+Fixed category crash
+
+2.3
+Added category options
+
+2.2
+Added new potions item category
+
+2.1
+Fixed bugs when trying to equip an item with only 1 item left in a category
+Dragging an item anywhere in the bag will now automatically try to add it an available empty slot
+A stack button has been added that when pressed will attempt to stack all stackable items
+An armour button has been added that when pressed will attempt to unequip all armour and jewels
+
+2.0
+Bags will not constantly resort
+Options window now has an option to set amount for all categories in one go
+When removing items from the bag a category will be removed when you close the bag instead of removal event
+Items are now sorted alphabetically always
+
+1.9
+Added user defined item categories
+Added reload button (left of search bar)
+
+1.8
+The bag no longer tries to items that are already in your backpack
+The bag no longer tries to remove items that are not in your backpack 
+Initial creation should have less chance to get stuck
+
+1.7
+Resize handle now moves if window is resized through window inputs
+Added search bar
+
+1.6
+Added options to adjust minimum amount to be its own category
+Added currency options
+Categories now resort themselves when adding/removing/moving items
+If a categoy can be its own (more than miscellaneous amount) it will split from miscellaneous and become its own category
+
+1.5
+Added more missing categories
+
+1.4
+Adding/removing/swapping items will now automatically update the item positions to fit their categories
+The entire window is now resizable in the lotro UI way
+Collapsed all empty slots in a single slot to not waste space
+Sorted the last item categories
+
+1.3
+Added loading for EU clients
+
+1.2
+No more phantom items on equipping
+Categories are now sorted by itemcount
+
+1.1
+Fix for full bags
+Does not open itself when getting loaded
+
+1.0
+Initial version

@@ -1,0 +1,41 @@
+1.5
+Fixes for target frame showing wrong health visually
+Classic frame is now useable again
+Added brawler mettle bar
+
+1.4
+Options reworked to fit a more adjustable setup
+
+1.3
+Target effects will now properly hide themselves when they get removed
+Swapped buff and debuff boxes around to better reflect most relevant situations
+Changed the target vitals base colour to red
+Bumped up the base colour background alpha
+When enabling WoW effect target effects are not in the middle of nowhere anymore
+Effects now get properly sorted even without text overlay
+Added brawler class colours
+
+1.2
+More customisation options
+    - Added a slimmer style that should fit better if you dont have the screen space
+    - Ability to turn off debuff/buff tracking
+    - More options for placing of text
+    - Number on the resource bar
+Changed default colours until I can be bothered to build colour options
+Resolved inaccuracies with resourcebar (fervour/attunement) positioning
+Changed default settings to reflect a more optimal setting
+Target vitals now work again
+Target vitals have their own effect tracking
+Vitals now turn more red when getting low (can be toggled)
+Red aura around your screen added when getting low (Can be toggled)
+
+Changed default colours until I can be bothered to build colour options
+Resolved inaccuracies with resourcebar (fervour/attunement) positioning
+Changed default settings to reflect a more optimal setting
+Target frame completely reworked
+
+1.1
+Added loading for EU clients
+
+1.0
+Initial version

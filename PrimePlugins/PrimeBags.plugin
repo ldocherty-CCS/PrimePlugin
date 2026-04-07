@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<Plugin>
+    <Information>
+        <Name>Prime Bags</Name>
+        <Author>Rolo</Author>
+        <Version>2.4</Version>
+        <Description>Prime Bags
+
+    </Description>
+        <Image>PrimePlugins/RaidTools/Images/bag.jpg</Image>
+    </Information>
+    <Package>PrimePlugins.Bags.Main</Package>
+        <Configuration Apartment="Prime Bags" />
+</Plugin>

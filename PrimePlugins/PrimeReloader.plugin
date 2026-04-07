@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<Plugin>
+    <Information>
+        <Name>~PrimeReloader</Name>
+        <Author>Rolo</Author>
+        <Version>1.1</Version>
+        <Description>Prime reloader. Hands off, buddy!</Description>
+        <Image>PrimePlugins/RaidTools/Images/RedCross.tga</Image>
+    </Information>
+    <Package>PrimePlugins.PrimeReloader.Main</Package>
+    <Configuration Apartment="~PrimeReloader" />
+</Plugin>

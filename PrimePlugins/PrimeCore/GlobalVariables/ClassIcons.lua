@@ -1,0 +1,23 @@
+_G.ClassIconTable = {
+    [Turbine.Gameplay.Class.Burglar] = 0x41007deb,
+    [Turbine.Gameplay.Class.Captain] = 0x41007de7,
+    [Turbine.Gameplay.Class.Champion] = 0x41007dec,
+    [(Turbine.Gameplay.Class.Mariner or Turbine.Gameplay.Class.Corsair or Turbine.Gameplay.Class.Chicken)] = 1092810869,
+    [Turbine.Gameplay.Class.Guardian] = 0x41007de8,
+    [Turbine.Gameplay.Class.Hunter] = 0x41007dea,
+    [Turbine.Gameplay.Class.LoreMaster] = 0x41007de9,
+    [Turbine.Gameplay.Class.Minstrel] = 0x41007de6,
+    [Turbine.Gameplay.Class.RuneKeeper] = 0x410ea238,
+    [Turbine.Gameplay.Class.Warden] = 0x410ea239,
+    [Turbine.Gameplay.Class.Beorning] = 0x4115370d,
+    [Turbine.Gameplay.Class.BlackArrow] = 0x41007def,
+    [Turbine.Gameplay.Class.Defiler] = 0x410e6bf4,
+    [Turbine.Gameplay.Class.Reaver] = 0x41007ded,
+    [Turbine.Gameplay.Class.Stalker] = 0x41007df1, 
+    [Turbine.Gameplay.Class.WarLeader] = 0x41007df0, 
+    [Turbine.Gameplay.Class.Weaver] = 0x41007dee, 
+    [Turbine.Gameplay.Class.Chicken] = 0x41091DE1,
+    [Turbine.Gameplay.Class.Troll] = 0x41091DE2,
+    [Turbine.Gameplay.Class.Ranger] = 0x41091DE3,
+    [Turbine.Gameplay.Class.Brawler] = 0x411F516F, --0x4122F875 | big 0x4120FCD8
+}

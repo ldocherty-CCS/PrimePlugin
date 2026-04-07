@@ -1,0 +1,2 @@
+import "PrimePlugins.RaidTools.Diagnostics.DiagnosticWindow"
+import "PrimePlugins.RaidTools.Diagnostics.LightWeightMemoryTracking"

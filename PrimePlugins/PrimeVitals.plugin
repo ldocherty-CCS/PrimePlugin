@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<Plugin>
+    <Information>
+        <Name>Prime Vitals</Name>
+        <Author>Rolo</Author>
+        <Version>1.5</Version>
+        <Description>Prime Vitals.
+
+An updated way to display vitals
+
+    </Description>
+        <Image>PrimePlugins/RaidTools/Images/Healer.tga</Image>
+    </Information>
+    <Package>PrimePlugins.Vitals.Main</Package>
+        <Configuration Apartment="Prime Vitals" />
+</Plugin>

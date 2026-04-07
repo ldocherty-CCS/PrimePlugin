@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<Plugin>
+    <Information>
+        <Name>Prime Party Vitals</Name>
+        <Author>Rolo</Author>
+        <Version>1.1</Version>
+        <Description>Prime Party Vitals
+    </Description>
+        <Image>PrimePlugins/RaidTools/Images/Healer.tga</Image>
+    </Information>
+    <Package>PrimePlugins.PartyVitals.Main</Package>
+    <Configuration Apartment="Prime Party Vitals" />
+</Plugin>
